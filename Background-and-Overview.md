@@ -6,7 +6,7 @@ Users of Key-wi will now have a one stop shop to see not only the most popular k
 
 To achieve this goal, the application will contain the following functionality:
 * User authentication
-* Each game will have it's own page containing popular keybinds for that game
+* Each game will have it's own page containing popular key-bindings for that game
 * Each binding will have it's own demo page where you can interact with a diagram of the controller to see which buttons are bound to what
 * Users will have many followers, and follow many users
 * Users will have a main feed that contains most recent new bindings created by those that they follow
