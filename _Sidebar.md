@@ -1,3 +1,5 @@
+
+
 ## 1. User Authentication
 Sign up, log in, log out
 Demo login
@@ -12,4 +14,3 @@ Users can like or dislike key binding posts
 
 ## 4. Follow players
 Users can follow users to populate their show page
-
